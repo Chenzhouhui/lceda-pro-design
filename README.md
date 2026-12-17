@@ -1,4 +1,4 @@
-# easyeda-pro-design Skill
+# lceda-pro-design Skill
 
 面向 **嘉立创EDA专业版（EasyEDA Pro / JLCEDA Pro）** 及原生 **`lceda-pro` / `easyeda-pro` CLI** 的端到端原理图与 PCB 硬件工程设计 Skill。
 
@@ -9,7 +9,7 @@
 ## 目录结构
 
 ```text
-easyeda-pro-design/
+lceda-pro-design/
 ├─ SKILL.md                                     # Skill 入口：任务范围、渐进加载路由、核心硬约束与交付判据
 ├─ README.md                                    # 使用说明、安装方式与提示词模板
 ├─ LICENSE                                      # MIT 开源许可
@@ -33,15 +33,15 @@ easyeda-pro-design/
 
 ## 安装方式
 
-将整个 `easyeda-pro-design` 目录（至少保留 `SKILL.md` 和 `references/`）复制到对应 AI 客户端的 Skill 目录即可：
+将整个 `lceda-pro-design` 目录（至少保留 `SKILL.md` 和 `references/`）复制到对应 AI 客户端的 Skill 目录即可：
 
 - **Antigravity：**
-  - 工程级：`<项目根目录>/.agents/skills/easyeda-pro-design`
-  - 全局级：`~/.gemini/config/skills/easyeda-pro-design`
+  - 工程级：`<项目根目录>/.agents/skills/lceda-pro-design`
+  - 全局级：`~/.gemini/config/skills/lceda-pro-design`
 - **Claude Code：**
-  - `~/.claude/skills/easyeda-pro-design`（Windows 为 `%USERPROFILE%\.claude\skills\easyeda-pro-design`）
+  - `~/.claude/skills/lceda-pro-design`（Windows 为 `%USERPROFILE%\.claude\skills\lceda-pro-design`）
 - **Codex：**
-  - `%USERPROFILE%\.codex\skills\easyeda-pro-design`（或 `%CODEX_HOME%\skills\easyeda-pro-design`）
+  - `%USERPROFILE%\.codex\skills\lceda-pro-design`（或 `%CODEX_HOME%\skills\lceda-pro-design`）
   - **注意：** 部分版本的 Codex 在 Skill 目录内存在 `README.md` 时可能无法正确识别 Skill，若安装至 `.codex/skills/` 后未被发现，请仅保留 `SKILL.md` 和 `references/`（移除该安装副本中的 `README.md`）。
 
 也可以不安装，直接在对话中指定 `SKILL.md` 的绝对路径让 Agent 按需读取。
@@ -76,11 +76,11 @@ easyeda-pro-design/
 
 | 场景 | 示例指令 |
 |---|---|
-| 新建原理图 | 按 `easyeda-pro-design` 通过 `lceda-pro` CLI 绘制 `<板子功能>` 原理图，优先立创商城基础库真实器件，用 Source API 精准连线，完成后运行 `SCH_Drc`、导出网表/BOM 并截图复核。 |
-| 原理图审查 | 按 `easyeda-pro-design` 只读审查当前原理图的电源树、器件封装/料号、悬空引脚、隐性短路与 LAYOUT 注释，按严重度输出带定位的问题清单。 |
-| 同步并布局 | 按 `easyeda-pro-design` 核对 ECO 差异后同步原理图到 PCB，保持已确认的板框和接口坐标，完成模块化布局、关键局部电路与可布线性检查。 |
-| 走线与铺铜 | 按 `easyeda-pro-design` 先完成网络功能分组和通道骨架，优先处理电源环路、晶振、差分与敏感采样，最后重建全部铺铜并执行逐层视觉检查与详细 DRC。 |
-| 投板与 SMT 准备 | 按 `easyeda-pro-design` 复核最终已验证版本，导出 Gerber、钻孔、BOM 和坐标文件到工程输出目录，并列出嘉立创 DFM 与 SMT 极性旋转零位待核查项（不触发下单）。 |
+| 新建原理图 | 按 `lceda-pro-design` 通过 `lceda-pro` CLI 绘制 `<板子功能>` 原理图，优先立创商城基础库真实器件，用 Source API 精准连线，完成后运行 `SCH_Drc`、导出网表/BOM 并截图复核。 |
+| 原理图审查 | 按 `lceda-pro-design` 只读审查当前原理图的电源树、器件封装/料号、悬空引脚、隐性短路与 LAYOUT 注释，按严重度输出带定位的问题清单。 |
+| 同步并布局 | 按 `lceda-pro-design` 核对 ECO 差异后同步原理图到 PCB，保持已确认的板框和接口坐标，完成模块化布局、关键局部电路与可布线性检查。 |
+| 走线与铺铜 | 按 `lceda-pro-design` 先完成网络功能分组和通道骨架，优先处理电源环路、晶振、差分与敏感采样，最后重建全部铺铜并执行逐层视觉检查与详细 DRC。 |
+| 投板与 SMT 准备 | 按 `lceda-pro-design` 复核最终已验证版本，导出 Gerber、钻孔、BOM 和坐标文件到工程输出目录，并列出嘉立创 DFM 与 SMT 极性旋转零位待核查项（不触发下单）。 |
 
 ## 核心设计特点
 

@@ -1,5 +1,5 @@
 ---
-name: easyeda-pro-design
+name: lceda-pro-design
 description: >-
   用于嘉立创EDA专业版（EasyEDA Pro / JLCEDA Pro，含原生 lceda-pro / easyeda-pro CLI）的原理图设计、器件选型与封装绑定、原理图转 PCB 同步、PCB 布局、走线、铺铜、规则验证、设计审查与嘉立创投板/SMT 资料准备。适用于从零新建或增量修改原理图、接手已有工程、PCB 布局布线与局部优化、ERC/DRC 与工程评审，以及 Gerber/BOM/坐标文件核对；不用于旧版标准版（6.x）工程或网页版无 CLI 环境的直接命令行驱动。
 ---
